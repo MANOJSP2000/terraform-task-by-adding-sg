@@ -1,0 +1,12 @@
+variable "count" {}
+variable "ami_id" {}
+variable "availability_zone" {}
+variable "instance_type" {}
+variable "key_name" {}
+variable "security_group_id" {}
+variable "subnet_id" {}
+variable "associate_public_ip" {}
+variable "iam_instance_profile" {}
+variable "user_data" {}
+variable "volume_type" {}
+variable "volume_size" {}
